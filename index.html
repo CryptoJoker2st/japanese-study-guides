@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Japanese Study Guides — Downloadable JLPT N1/N2 Notes (PDF)</title>
+<meta name="description" content="Original JLPT N1/N2 vocabulary and grammar study notes in PDF format. USD $4.99 one-time payment, delivered by download link or email. No subscription, no physical shipping." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f7f5; --surface:#ffffff; --surface-2:#eef0ee;
+    --ink:#17201c; --muted:#5a6660; --line:#dde2dd;
+    --accent:#c73e2e; --accent-ink:#ffffff; --accent-soft:#fbeae7;
+    --teal:#14584c; --teal-soft:#e3efeb;
+    --gold:#9a6b1f;
+    --shadow:0 18px 45px rgba(23,32,28,.10);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101512; --surface:#171d1a; --surface-2:#1e2622;
+      --ink:#eef2ef; --muted:#a7b3ab; --line:#2b352f;
+      --accent:#e05a47; --accent-soft:#33201d;
+      --teal:#7fc7b2; --teal-soft:#1b2c27;
+      --gold:#d3a85c;
+      --shadow:0 18px 45px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"IBM Plex Sans","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--teal)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 8px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--teal);background:var(--teal-soft);padding:6px 12px;border-radius:999px}
+  .kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  h1{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:clamp(34px,5.4vw,54px);line-height:1.08;margin:18px 0 10px;letter-spacing:-.01em}
+  .subtitle-zh{font-family:"Noto Sans SC",sans-serif;font-size:17px;color:var(--muted);margin:0 0 16px}
+  .lede{font-size:17px;color:var(--muted);max-width:34em;margin:0 0 22px}
+  .lede strong{color:var(--ink);font-weight:600}
+  .price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px;margin:0 0 18px}
+  .price{font-size:40px;font-weight:700;letter-spacing:-.02em;line-height:1}
+  .price small{font-size:16px;font-weight:600;color:var(--muted)}
+  .price-note{font-size:14px;color:var(--muted)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s ease,background .15s ease}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{transform:translateY(-1px)}
+  .btn-ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+  .terms{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin:0;padding:0;list-style:none}
+  .terms li{display:flex;align-items:center;gap:7px}
+  .terms svg{flex:none;color:var(--teal)}
+  /* ---------- product visual (CSS PDF stack) ---------- */
+  .visual{position:relative;padding:18px 6px 26px}
+  .stack{position:relative;max-width:340px;margin:0 auto}
+  .sheet{position:absolute;inset:0;border-radius:10px;background:var(--surface-2);border:1px solid var(--line)}
+  .sheet.s1{transform:rotate(-5deg) translate(-10px,8px)}
+  .sheet.s2{transform:rotate(4deg) translate(12px,4px)}
+  .cover{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:30px 28px 26px;aspect-ratio:3/4.1;display:flex;flex-direction:column}
+  .cover .jp{font-family:"Noto Serif JP",serif;font-size:15px;letter-spacing:.35em;color:var(--muted)}
+  .cover .big{font-family:"Noto Serif JP",serif;font-weight:700;font-size:64px;line-height:1.1;margin:14px 0 4px}
+  .cover .big .n1{color:var(--accent)}
+  .cover .cover-title{font-family:"Newsreader",Georgia,serif;font-size:23px;font-weight:600;line-height:1.25;margin:6px 0 4px}
+  .cover .cover-sub{font-size:13.5px;color:var(--muted);margin:0}
+  .cover .rule{height:3px;width:52px;background:var(--accent);border-radius:2px;margin:18px 0}
+  .cover .lines{margin-top:auto;display:grid;gap:9px}
+  .cover .lines i{display:block;height:8px;border-radius:4px;background:var(--surface-2)}
+  .cover .lines i:nth-child(2){width:82%}
+  .cover .lines i:nth-child(3){width:64%}
+  .cover .foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+  .pdf-badge{background:var(--accent-soft);color:var(--accent);padding:4px 10px;border-radius:999px;letter-spacing:.08em}
+  .visual-caption{text-align:center;font-size:13px;color:var(--muted);margin:16px 0 0}
+  /* ---------- sections ---------- */
+  section{padding:34px 0}
+  .section-head{max-width:44em;margin-bottom:20px}
+  h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin:0 0 8px}
+  .section-head p{color:var(--muted);margin:0}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.07em;color:var(--accent);margin-bottom:10px}
+  ul.check{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  ul.check li{display:flex;gap:11px;font-size:15.5px}
+  ul.check svg{flex:none;margin-top:3px;color:var(--teal)}
+  ul.check .muted{color:var(--muted)}
+  .note{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+  .note h3{margin:0 0 8px;font-size:16px}
+  .note p{margin:0 0 8px;font-size:15px;color:var(--ink)}
+  .note p:last-child{margin-bottom:0}
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:step}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .step .num{width:34px;height:34px;border-radius:50%;background:var(--teal-soft);color:var(--teal);font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+  .step h3{margin:0 0 6px;font-size:16px}
+  .step p{margin:0;color:var(--muted);font-size:15px}
+  /* terms table */
+  .terms-table{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .terms-table dl{margin:0}
+  .row{display:grid;grid-template-columns:220px 1fr;gap:8px 24px;padding:16px 22px;border-top:1px solid var(--line)}
+  .row:first-child{border-top:none}
+  .row dt{font-weight:600;font-size:15px}
+  .row dd{margin:0;color:var(--muted);font-size:15px}
+  .row dd strong{color:var(--ink)}
+  /* buy */
+  .buy{background:var(--teal-soft);border:1px solid var(--line);border-radius:22px;padding:30px}
+  .buy-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+  .buy h2{margin-bottom:8px}
+  .buy p{color:var(--muted);margin:0 0 10px}
+  .buy .price{font-size:36px}
+  .buy-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .buy-card ul{list-style:none;margin:14px 0 18px;padding:0;display:grid;gap:9px;font-size:14.5px;color:var(--muted)}
+  .buy-card ul li{display:flex;justify-content:space-between;gap:16px}
+  .buy-card ul li b{color:var(--ink);font-weight:600;text-align:right}
+  .buy-card .btn{width:100%}
+  .small{font-size:13px;color:var(--muted)}
+  /* faq */
+  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:48px;display:flex;align-items:center}
+  details p{margin:0 0 16px;color:var(--muted);font-size:15px}
+  /* footer */
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:30px 0 44px}
+  .foot-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+  footer h3{margin:0 0 8px;font-size:16px}
+  footer p{margin:0 0 8px;color:var(--muted);font-size:14.5px}
+  .mail{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:16px}
+  .disclaimer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+
+  /* legal */
+  .legal{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;margin-bottom:16px}
+  .legal h2{font-size:24px;margin-bottom:4px}
+  .legal .updated{font-size:13px;color:var(--muted);margin:0 0 16px}
+  .legal h3{font-size:15.5px;margin:18px 0 6px}
+  .legal p,.legal li{font-size:15px;color:var(--muted)}
+  .legal p{margin:0 0 10px}
+  .legal ul{margin:0 0 10px;padding-left:20px;display:grid;gap:6px}
+  .legal strong{color:var(--ink)}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;font-weight:600}
+  .foot-links a{display:inline-flex;align-items:center;min-height:44px}
+  @media (max-width:820px){
+    .hero{padding-top:28px}
+    .hero-grid{grid-template-columns:1fr;gap:8px}
+    .visual{order:2;padding-top:6px}
+    .grid-3,.steps{grid-template-columns:1fr}
+    .grid-2,.buy-grid,.foot-grid{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr;gap:2px}
+    .buy{padding:22px}
+    section{padding:26px 0}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- ============ HERO / PRODUCT ============ -->
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker"><span class="dot"></span>Downloadable Japanese study guides</span>
+        <h1>JLPT N1 / N2 vocabulary &amp; grammar study notes</h1>
+        <p class="subtitle-zh">日语 N1 / N2 词汇与语法学习笔记 · PDF 电子版</p>
+        <p class="lede">Original study notes <strong>written and organized by the seller</strong> for learners preparing for the Japanese-Language Proficiency Test at N1 and N2 level — vocabulary and grammar explained, grouped, and ready to review. Delivered as <strong>PDF files</strong> you can read on your phone, tablet, or computer.</p>
+
+        <div class="price-row">
+          <span class="price"><small>USD</small> $4.99</span>
+          <span class="price-note">Complete bundle · one-time payment</span>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#buy">Buy the bundle — $4.99</a>
+          <a class="btn btn-ghost" href="#inside">See what's inside</a>
+        </div>
+
+        <ul class="terms">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>One-time payment, no subscription</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Digital delivery only — nothing is shipped</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>PDF download link or email delivery</li>
+        </ul>
+      </div>
+
+      <div class="visual" aria-hidden="true">
+        <div class="stack">
+          <div class="sheet s1"></div>
+          <div class="sheet s2"></div>
+          <div class="cover">
+            <div class="jp">日本語学習ノート</div>
+            <div class="big"><span class="n1">N1</span>・N2</div>
+            <p class="cover-title">Vocabulary &amp; Grammar Study Notes</p>
+            <p class="cover-sub">Original notes, organized for review</p>
+            <div class="rule"></div>
+            <div class="lines"><i></i><i></i><i></i></div>
+            <div class="foot"><span>DIGITAL DOWNLOAD</span><span class="pdf-badge">PDF</span></div>
+          </div>
+        </div>
+        <p class="visual-caption">The complete bundle, delivered as PDF files.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ WHAT'S INSIDE ============ -->
+  <section id="inside">
+    <div class="section-head">
+      <h2>What's inside</h2>
+      <p>One bundle covering both levels. The notes collect the words and grammar patterns that matter at N1 and N2, with explanations and worked answers so you can check your understanding as you study.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <span class="tag">VOCABULARY</span>
+        <h3>Word lists with explanations</h3>
+        <p>N1 and N2 vocabulary organized by topic and usage, with meanings and notes on easily confused words.</p>
+      </div>
+      <div class="card">
+        <span class="tag">GRAMMAR</span>
+        <h3>Grammar patterns, explained</h3>
+        <p>Key N1/N2 grammar points broken down in plain language, with example usage and common pitfalls.</p>
+      </div>
+      <div class="card">
+        <span class="tag">PRACTICE</span>
+        <h3>Questions with worked answers</h3>
+        <p>Practice questions with full answer explanations, including notes on common mistakes, so each question teaches something.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCOPE NOTES ============ -->
+  <section>
+    <div class="grid-2">
+      <div>
+        <div class="section-head">
+          <h2>Scope &amp; source notes</h2>
+          <p>Please read before buying — this is exactly what the bundle does and does not contain.</p>
+        </div>
+        <ul class="check">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>2019–2024 material covers vocabulary only.</strong> <span class="muted">Grammar coverage for those years is not included.</span></span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>July 2025 material is practice material.</strong> <span class="muted">In the source notes it is labeled as practice / predicted questions, not an official exam paper.</span></span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Original notes, not official papers.</strong> <span class="muted">These are the seller's own study notes and explanations. Official JLPT past papers are not sold here.</span></span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>PDF format.</strong> <span class="muted">Files open in any standard PDF reader on phone, tablet, or computer. No app or account is required to read them.</span></span></li>
+        </ul>
+      </div>
+      <div class="note">
+        <h3>Who this is for</h3>
+        <p>Learners preparing for JLPT N1 or N2 who want vocabulary and grammar consolidated in one place for review — especially in the weeks before the exam, when working through scattered notes is slow.</p>
+        <p>If you need official past papers, listening audio, or a full mock-exam course, this bundle is not that. It is a set of study notes: words, grammar, and explained practice questions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DELIVERY ============ -->
+  <section id="delivery">
+    <div class="section-head">
+      <h2>How delivery works</h2>
+      <p>This is a digital product. There is no physical shipping, no delivery fee, and nothing arrives by post.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Pay once</h3>
+        <p>Complete the one-time payment of USD $4.99 through the Creem secure checkout link. No subscription is created and nothing renews.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Get your files</h3>
+        <p>After payment, the PDF files are delivered by <strong>download link or email</strong> to the address used at checkout.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Start studying</h3>
+        <p>Download the PDFs and keep them. If a link expires or a file won't open, contact us and we'll re-send it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BUY ============ -->
+  <section id="buy">
+    <div class="buy">
+      <div class="buy-grid">
+        <div>
+          <h2>Buy the complete bundle</h2>
+          <p>Checkout is completed through a <strong>Creem secure payment link</strong>. Creem acts as merchant of record and processes the payment — this page never asks for or collects card details. To purchase, email us and we will send you the Creem checkout link; your PDFs are delivered by download link or email right after payment.</p>
+          <p class="small">Questions before buying? Email <a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a> and we'll reply with details.</p>
+        </div>
+        <div class="buy-card">
+          <span class="price"><small>USD</small> $4.99</span>
+          <ul>
+            <li><span>Product</span><b>N1/N2 notes bundle (PDF)</b></li>
+            <li><span>Payment</span><b>One-time</b></li>
+            <li><span>Subscription</span><b>None</b></li>
+            <li><span>Delivery</span><b>Download link / email</b></li>
+            <li><span>Shipping</span><b>None — digital only</b></li>
+          </ul>
+          <a class="btn btn-primary" href="mailto:smellycat@muse.ai?subject=Purchase%20—%20JLPT%20N1%2FN2%20study%20notes%20bundle%20(USD%204.99)&body=Hello%2C%0A%0AI%20would%20like%20to%20buy%20the%20JLPT%20N1%2FN2%20vocabulary%20and%20grammar%20study%20notes%20bundle%20(PDF)%20for%20USD%204.99.%20Please%20send%20me%20the%20Creem%20secure%20checkout%20link.%0A%0AThank%20you.">Email to purchase</a>
+          <p class="small" style="margin:12px 0 0;text-align:center">You'll receive a Creem secure checkout link by reply.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TERMS ============ -->
+  <section id="terms">
+    <div class="section-head">
+      <h2>Price, delivery &amp; refund terms</h2>
+      <p>The full terms in one place.</p>
+    </div>
+    <div class="terms-table">
+      <dl>
+        <div class="row"><dt>Product</dt><dd>Original JLPT N1/N2 vocabulary and grammar study notes, written and organized by the seller, in <strong>PDF format</strong>.</dd></div>
+        <div class="row"><dt>Price</dt><dd><strong>USD $4.99</strong> for the complete bundle. One-time payment; <strong>no subscription</strong> and no recurring billing.</dd></div>
+        <div class="row"><dt>Delivery</dt><dd>Digital delivery by <strong>download link or email</strong> after payment. <strong>No physical goods are shipped</strong> and there is no shipping charge.</dd></div>
+        <div class="row"><dt>Refund policy</dt><dd>If you cannot access the files, or a file is defective or incomplete, contact us <strong>within 14 days of purchase</strong> at <a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a>. We will first re-send or replace the files; if the problem cannot be fixed, we will <strong>refund your payment</strong>.</dd></div>
+        <div class="row"><dt>Contact</dt><dd><a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a> — for purchase links, delivery problems, refunds, or questions about the contents.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section>
+    <div class="section-head"><h2>Questions</h2></div>
+    <details>
+      <summary>Is this an official JLPT product?</summary>
+      <p>No. These are original study notes created and organized by the seller. This product is not published by, endorsed by, or affiliated with the JLPT, JEES, or the Japan Foundation, and it does not contain official exam papers.</p>
+    </details>
+    <details>
+      <summary>What exactly do I receive?</summary>
+      <p>PDF files containing N1/N2 vocabulary and grammar study notes with explained practice questions. Note the scope: 2019–2024 material covers vocabulary only, and the July 2025 material is labeled in the source notes as practice / predicted questions.</p>
+    </details>
+    <details>
+      <summary>How and when do I get the files?</summary>
+      <p>After your one-time payment, the PDFs are sent by download link or email to the address used at checkout. Nothing is shipped physically.</p>
+    </details>
+    <details>
+      <summary>Is there a subscription or renewal?</summary>
+      <p>No. USD $4.99 is a single, one-time payment for the complete bundle. There is no subscription, no auto-renewal, and no further charge.</p>
+    </details>
+    <details>
+      <summary>What if a file won't open or the link doesn't work?</summary>
+      <p>Email <a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a> within 14 days of purchase. We'll re-send or replace the files, and if the problem can't be fixed, we'll refund you.</p>
+    </details>
+  </section>
+
+
+  <!-- ============ TERMS OF SERVICE ============ -->
+  <section id="terms-of-service">
+    <div class="legal">
+      <h2>Terms of Service</h2>
+      <p class="updated">Last updated: 21 December 2026</p>
+      <p>These terms apply to purchases of the JLPT N1/N2 vocabulary and grammar study notes bundle (PDF) sold through this website. Payments are processed by <strong>Creem</strong>, which acts as merchant of record for the transaction.</p>
+      <h3>1. The product</h3>
+      <p>The product is a bundle of <strong>original study notes</strong> written and organized by the seller, delivered as PDF files. The notes are study material only. They are <strong>not official exam papers</strong>, and this product is <strong>not affiliated with, endorsed by, or sponsored by the JLPT, Japan Educational Exchanges and Services (JEES), or the Japan Foundation</strong>. Scope notes: material covering 2019–2024 is vocabulary only, and the July 2025 material is labeled in the source notes as practice / predicted questions.</p>
+      <h3>2. Price and payment</h3>
+      <p>The price is <strong>USD $4.99</strong>, charged as a <strong>one-time payment</strong> through a Creem secure checkout link. There is <strong>no subscription</strong>, no auto-renewal, and no recurring billing. Applicable taxes, if any, are handled by Creem as merchant of record and shown at checkout.</p>
+      <h3>3. Delivery</h3>
+      <p>This is a digital product. After payment is confirmed, the PDF files are delivered by <strong>download link or email</strong> to the email address provided at checkout. No physical goods are shipped and there is no shipping charge.</p>
+      <h3>4. License — personal study use only</h3>
+      <p>Your purchase grants you a non-exclusive, non-transferable license to use the files for your <strong>own personal study</strong>. You may store copies on your own devices for that purpose. You may not:</p>
+      <ul>
+        <li>redistribute, share, upload, or publish the files, in whole or in part;</li>
+        <li>resell, rent, sublicense, or otherwise commercially exploit the files or their contents;</li>
+        <li>remove or alter any copyright or attribution notices in the files.</li>
+      </ul>
+      <p>All rights not expressly granted remain with the seller.</p>
+      <h3>5. Refunds and replacements</h3>
+      <p>If you cannot access the files, or a file is defective or incomplete, contact us <strong>within 14 days of purchase</strong> at <a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a>. We will first re-send or replace the files; if the problem cannot be fixed, we will refund your payment through Creem.</p>
+      <h3>6. Contact</h3>
+      <p>Questions about these terms, your order, or delivery: <a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============ PRIVACY POLICY ============ -->
+  <section id="privacy-policy">
+    <div class="legal">
+      <h2>Privacy Policy</h2>
+      <p class="updated">Last updated: 21 December 2026</p>
+      <p>This policy explains what information is handled when you buy the JLPT N1/N2 study notes bundle through this website, and how it is used.</p>
+      <h3>1. Payment processing by Creem</h3>
+      <p>Payments are processed by <strong>Creem</strong>, which acts as <strong>merchant of record</strong> for the sale. When you check out through the Creem secure payment link, your payment details are provided to Creem and handled under Creem's own privacy policy. <strong>This website does not collect, see, or store your card details.</strong></p>
+      <h3>2. Information we receive</h3>
+      <p>To deliver your purchase we receive the <strong>email address</strong> you provide at checkout, along with order details (product purchased, amount, and date). If you email us for support, we receive the contents of your message and your email address.</p>
+      <h3>3. How your email is used</h3>
+      <p>Your email address is used <strong>only for delivery of the PDF files and for customer support</strong> — for example, re-sending files or handling a refund request. It is not sold, and it is not used for unrelated marketing.</p>
+      <h3>4. Contact</h3>
+      <p>For any privacy question, or to ask about the information connected with your order, contact us at <a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER / CONTACT ============ -->
+  <footer>
+    <div class="foot-grid">
+      <div>
+        <h3>Japanese Study Guides</h3>
+        <p>Downloadable Japanese study guides — original JLPT N1/N2 vocabulary and grammar notes in PDF format, sold as a one-time purchase with digital delivery.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>For purchases, delivery help, or refunds:</p>
+        <a class="mail" href="mailto:smellycat@muse.ai">smellycat@muse.ai</a>
+      </div>
+    </div>
+    <nav class="foot-links" aria-label="Legal">
+      <a href="#terms-of-service">Terms of Service</a>
+      <a href="#privacy-policy">Privacy Policy</a>
+      <a href="#terms">Price, delivery &amp; refund terms</a>
+      <a href="mailto:smellycat@muse.ai">smellycat@muse.ai</a>
+    </nav>
+    <p class="disclaimer">Disclaimer: This is an independent study product. It is not affiliated with, endorsed by, or sponsored by the Japanese-Language Proficiency Test (JLPT), Japan Educational Exchanges and Services (JEES), or the Japan Foundation. JLPT is a trademark of its respective owners; the name is used here only to describe the level the notes are written for. The July 2025 material in this bundle is labeled in the source notes as practice / predicted questions.</p>
+  </footer>
+
+</main>
+</body>
+</html>
