@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smellycat0222.xyz/sitemap.xml
